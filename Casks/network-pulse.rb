@@ -1,6 +1,6 @@
 cask "network-pulse" do
-  version "1.19.0"
-  sha256 "69b99702e413f92d18dd582f83611fed9495a53ecf87483c4b9fe5bff7a97672"
+  version "1.20.0"
+  sha256 "8936a361d6d7335e53b7757f0e8b11207502d2a70b9cc7b9870fd960107571aa"
 
   url "https://doccolabs.com/downloads/network-pulse-#{version}.dmg"
   name "Network Pulse"
